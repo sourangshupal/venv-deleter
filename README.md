@@ -61,6 +61,10 @@ dependencies (PySide6, send2trash), and launches the app.
 5. **Free the space.** Empty your system Trash when you're confident. The
    status line keeps a running total of what you've moved there.
 
+## License
+
+The project is licensed under the [MIT License](LICENSE).
+
 ## Development
 
 ```bash
